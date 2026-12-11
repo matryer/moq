@@ -87,7 +87,7 @@ func TestCompleteSignup(t *testing.T) {
 
 	var sentTo string
 
-	mockedEmailSender = &EmailSenderMock{
+	mockedEmailSender := &EmailSenderMock{
 		SendFunc: func(to, subject, body string) error {
 			sentTo = to
 			return nil
